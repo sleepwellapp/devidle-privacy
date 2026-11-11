@@ -13,7 +13,7 @@
 - **Achats** : d'éventuels achats intégrés sont traités par Google Play Billing ; nous ne voyons ni ne stockons aucune donnée de paiement.
 - La suppression de l'application supprime toutes les données locales du jeu.
 
-Contact : sylvain69740@gmail.com
+Contact : crescoapps@gmail.com
 
 ## English
 
@@ -26,4 +26,4 @@ Contact : sylvain69740@gmail.com
 - **Purchases**: any in-app purchases are processed by Google Play Billing; we never see or store any payment data.
 - Uninstalling the app deletes all local game data.
 
-Contact: sylvain69740@gmail.com
+Contact: crescoapps@gmail.com
